@@ -50,5 +50,5 @@ const server = net.createServer((client) => {
 });
 
 server.listen(PORT, () => {
-  console.log(`SOCKS5 Proxy Çalışıyor: 0.0.0.0:${PORT}`);
+  console.log(`SOCKS5 Proxy Running: 0.0.0.0:${PORT}`);
 });
